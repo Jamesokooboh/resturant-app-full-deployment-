@@ -1,0 +1,23 @@
+{
+  "name": "restaurant-app",
+  "version": "1.0.0",
+  "description": "A production-ready Node.js restaurant app prepared for EKS, RDS MySQL, CI/CD, and monitoring.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "db:init": "node scripts/init-db.js"
+  },
+  "keywords": [
+    "nodejs",
+    "restaurant",
+    "authentication",
+    "mysql",
+    "eks"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "mysql2": "^3.15.2"
+  }
+}

@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: restaurant-app-config
+data:
+  NODE_ENV: "production"
+  APP_NAME: "Savory Table"
+  PORT: "3000"
+  DB_PORT: "3306"
+  DB_NAME: "restaurant_app"
+  DB_CONNECTION_LIMIT: "10"
+  SESSION_COOKIE_NAME: "sid"
+  SESSION_TTL_SECONDS: "86400"
